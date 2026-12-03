@@ -42,4 +42,7 @@ public class NewSwingUI implements UIContext {
     }
   }
  
+  public void drawCircle(Point center, int radius) {
+    graphics.drawOval(center.x - radius, center.y - radius, 2 * radius, 2 * radius);
+  }
 }
